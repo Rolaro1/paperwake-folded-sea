@@ -1,0 +1,66 @@
+*{box-sizing:border-box}
+body{margin:0;background:#153944;color:#153944;font: bold 17px Arial;overflow:hidden}
+main{position:absolute;left:50%;top:50%;width:1280px;height:800px;background:#faf3de;padding:0 24px;display:grid;grid-template-columns:960px 252px;grid-template-rows:85px 655px 60px;column-gap:20px}
+header,.bar,.help,.leg,.hand,.choices{display:flex;align-items:center;justify-content:space-between}
+header,.help{grid-column:span 2}
+header{letter-spacing:3px;font-size:13px;justify-content:start;gap:25px}
+header b{margin-left:auto;color:#bf4027;font-size:21px;letter-spacing:0}
+i,h1,h2,h3,strong{font-family:Georgia}
+i{font-size:46px;letter-spacing:-3px}
+button{cursor:pointer;background:#153944;color:#fff7dc;border:none;border-radius:9px;padding:13px 21px;font: bold 17px Arial}
+button:disabled{cursor:default}
+button:enabled:hover,button:focus-visible{outline:4px solid #ee6541;outline-offset:2px;transform:translateY(-4px)}
+article{text-align:center;background:#e0efe3;border-radius:18px;overflow:hidden;position:relative}
+article:has(.stage){background:transparent;overflow:visible}
+aside{border:2px solid #153944;border-radius:18px;padding:18px;font-size:15px;line-height:1.65}
+h2,h3{font-size:29px;margin:0 0 12px}
+h1{font-size:49px;letter-spacing:-2px;margin:37px 0 9px}
+.leg{height:65px;position:relative;gap:8px}
+.leg b{flex:1;text-align:center;background:#e1deca;border-radius:20px;padding:4px}
+.leg:not(:last-of-type):after{content:'';position:absolute;top:49px;left:67px;width:85px;height:34px;background:linear-gradient(22deg,transparent 47%,#97a899 48% 51%,transparent 52%),linear-gradient(-22deg,transparent 47%,#97a899 48% 51%,transparent 52%);border-inline:2px solid #97a899}
+.leg.now b{background:#ffca55}
+.leg b.taken{background:#153944;color:white}
+.now small{color:#d34322}
+hr{margin:21px 0;border:1px solid #c3bfa9}
+.help{justify-content:center;font-size:15px}
+svg{display:block;width:100%}
+.stage{border-radius:18px;overflow:hidden;position:relative}
+section{position:absolute;top:16px;left:22px;background:#fff8e3;border:2px solid;border-radius:12px;padding:9px 16px;font: bold 22px Georgia;min-width:210px}
+.foe{left:auto;right:22px}
+em{font:bold 18px Arial;color:#156e67}
+.foe em{color:#c33823}
+footer{position:absolute;bottom:8px;left:0;right:0;color:white;text-shadow:0 1px 4px black}
+.bar{height:70px;font-size:18px}
+.bar b,.bar span{padding:10px 15px;background:#ffca55;border-radius:9px;font-size:20px}
+.bar span{background:#97d8ce}
+.bar button{background:#c53f22}
+.hand{gap:10px;justify-content:center}
+.card{position:relative;background:#fffcf0;color:inherit;border:2px solid;border-radius:14px;padding:6px 2px;width:184px;height:202px;box-shadow:0 4px #153944;flex-shrink:1}
+.card svg{height:96px}
+.card b,.card small{position:absolute;top:7px;left:7px;background:#153944;color:white;border-radius:100%;width:29px;line-height:29px;font-size:19px}
+.card small{left:auto;right:5px;background:none;color:#526364;font-size:14px}
+.card strong{display:block;background:var(--color);padding:5px 0;font-size:20px;margin:3px 0 6px}
+.card span{display:block;font-size:15px;line-height:19px;height:40px}
+.hand:has(.card:nth-child(6)) .card strong{font-size:16px}
+.hand:has(.card:nth-child(6)) .card span{font-size:13px}
+.hand .card:disabled{opacity:.65}
+.map{position:relative;margin:40px auto 50px}
+.node{position:absolute;margin:-65px -71px;width:142px;height:130px;padding:5px;background:#f9f6e5;color:inherit;border:2px solid;font-size:16px}
+.node svg{height:71px}
+.node small{display:block;font-size:12px;letter-spacing:1px;margin-top:5px}
+.node:enabled{background:#ffce56;box-shadow:0 5px #153944}
+.done{background:#153944;color:white}
+.prize{height:380px;gap:33px}
+.prize .card{width:241px;height:300px}
+.prize svg{height:166px}
+.prize strong{font-size:26px}
+.prize span{font-size:19px;line-height:23px}
+article>svg{height:345px;margin:20px auto}
+.choices{justify-content:center;gap:18px}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:8px 0 16px}
+.grid .card{width:145px;height:163px}
+.grid svg{height:62px}
+.grid strong{font-size:16px}
+.grid span{font-size:13px}
+.grid button:disabled{box-shadow:none}
+article>h2{margin-top:14px;text-transform:capitalize}
